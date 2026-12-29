@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Events</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div id="navbar"></div>
+
+    <div class="hero">
+        <h1>Discover &amp; Join College Events</h1>
+        <p>Technical fests, workshops, seminars, cultural nights and more - all in one place.</p>
+    </div>
+
+    <div class="container">
+        <div class="filter-bar">
+            <input type="text" id="searchBox" placeholder="Search by event name, venue or organizer...">
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option>Technical</option>
+                <option>Cultural</option>
+                <option>Workshop</option>
+                <option>Seminar</option>
+                <option>Sports</option>
+                <option>Other</option>
+            </select>
+            <select id="feeFilter">
+                <option value="">Free &amp; Paid</option>
+                <option value="free">Free events</option>
+                <option value="paid">Paid events</option>
+            </select>
+        </div>
+
+        <div id="eventsArea"></div>
+    </div>
+
+    <div class="footer">College Event Management System &middot; Mini Project (BCS586) &middot; ATME College of Engineering</div>
+    <script src="/js/common.js"></script>
+    <script src="/js/home.js"></script>
+</body>
+</html>

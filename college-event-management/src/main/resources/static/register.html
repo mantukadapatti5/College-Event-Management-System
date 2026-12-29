@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - College Events</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div id="navbar"></div>
+
+    <div class="container">
+        <div class="card auth-card">
+            <h2>Create your account</h2>
+            <p class="sub">Student sign up</p>
+
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" placeholder="e.g. Aameena Shaikh" maxlength="100" autocomplete="name">
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="usn">USN *</label>
+                    <input type="text" id="usn" placeholder="e.g. 4AD24CS001" maxlength="12" style="text-transform:uppercase">
+                </div>
+                <div class="form-group">
+                    <label for="department">Department *</label>
+                    <select id="department"><option value="">Loading...</option></select>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="semester">Semester *</label>
+                    <select id="semester">
+                        <option value="">Select</option>
+                        <option>1</option><option>2</option><option>3</option><option>4</option>
+                        <option>5</option><option>6</option><option>7</option><option>8</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone (optional)</label>
+                    <input type="tel" id="phone" placeholder="10-digit mobile" maxlength="10" autocomplete="tel">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" placeholder="you@atme.com" maxlength="100" autocomplete="email">
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" placeholder="Min 8 characters" maxlength="72" autocomplete="new-password">
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password *</label>
+                    <input type="password" id="confirmPassword" placeholder="Repeat password" maxlength="72" autocomplete="new-password">
+                </div>
+            </div>
+            <p class="form-hint" style="margin:-8px 0 14px">Password must be 8+ characters with at least one letter and one number.</p>
+            <div id="formError" class="field-error" style="margin-bottom:10px"></div>
+
+            <button class="btn btn-block" id="registerBtn">Sign Up</button>
+
+            <p style="margin-top:16px; font-size:14px;">Already have an account? <a href="/login.html">Login</a></p>
+        </div>
+    </div>
+
+    <div class="footer">College Event Management System &middot; Mini Project (BCS586) &middot; ATME College of Engineering</div>
+    <script src="/js/common.js"></script>
+    <script src="/js/auth.js"></script>
+    <script>initRegister();</script>
+</body>
+</html>

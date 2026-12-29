@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - College Events</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div id="navbar"></div>
+
+    <div class="container">
+        <div class="card auth-card">
+            <h2>Welcome back</h2>
+            <p class="sub">Login to register for events.</p>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="you@atme.com" autocomplete="username">
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Your password" autocomplete="current-password">
+            </div>
+            <button class="btn btn-block" id="loginBtn">Login</button>
+
+            <p style="margin-top:16px; font-size:14px;">New here? <a href="/register.html">Create an account</a></p>
+            <p style="margin-top:12px; font-size:12px; color:#6b7280;">
+                Demo: student@atme.com / student123 &nbsp;|&nbsp; admin@atme.com / admin123
+            </p>
+        </div>
+    </div>
+
+    <div class="footer">College Event Management System &middot; Mini Project (BCS586) &middot; ATME College of Engineering</div>
+    <script src="/js/common.js"></script>
+    <script src="/js/auth.js"></script>
+    <script>initLogin();</script>
+</body>
+</html>
